@@ -1,7 +1,8 @@
-Welcome to the sawtooth-next-directory wiki!
+# Sawtooth NEXT Directory
 
-Resources: 
+#### Repository: https://github.com/hyperledger/sawtooth-next-directory
+#### Chat: [Rocket Chat](https://chat.hyperledger.org/channel/sawtooth-next-directory)
+#### Specification: [Specification](../Specification)
+#### Contributions: [Contribution Guidelines](https://github.com/hyperledger/sawtooth-next-directory/blob/master/CONTRIBUTING.md)
 
-  Team Chat: https://chat.hyperledger.org/channel/sawtooth-next-directory
 
-  Hyperledger Intro: https://courses.edx.org/courses/course-v1:LinuxFoundationX+LFS171x+3T2017/course/
