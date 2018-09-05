@@ -33,3 +33,7 @@ git push
 ### 5. Create a feature branch
 
 ...
+
+### N. Commit the changes
+
+[How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
