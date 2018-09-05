@@ -1,0 +1,25 @@
+Go to: https://github.com/orgs/hyperledger/teams/sawtooth-core-contributors/members
+
+And click "Request to Join"
+
+***
+
+Then, an existing member needs to submit a HelpDesk request to have that user approved.
+
+HelpDesk: https://rt.linuxfoundation.org/SelfService/
+
+Request Type: HelpDesk
+
+#### Subject: 
+Add {user} to team sawtooth-core-contributors (GitHub)
+
+#### Body:
+
+Can you please add {name}, user "{user}" to team "sawtooth-core-contributors" on GitHub.
+
+Membership in this team is required to have permissions to collaborate on the "sawtooth-next-directory" repo.
+
+Thanks!
+
+
+
