@@ -250,7 +250,9 @@ Add​ ​a​ ​Role​ ​as​ ​a​ ​member​ ​of​ ​another​ �
   
 ### State​ ​Change
 * RoleToRemove​ ​is​ ​removed​ ​to​ ​RoleToLeave​ ​MemeberRoles​ ​list
-* RoleToLeave​ ​is​ ​removed​ ​to​ ​RoleToRemove​ ​Roles​ ​list Task​ ​Transactions
+* RoleToLeave​ ​is​ ​removed​ ​to​ ​RoleToRemove​ ​Roles​ ​list
+
+# Task​ ​Transactions
 
 ## TaskCreate
 Create​ ​a​ ​new​ ​Task​ ​in​ ​the​ ​system. 
@@ -265,7 +267,9 @@ Create​ ​a​ ​new​ ​Task​ ​in​ ​the​ ​system.
 
 ### State​ ​Change
 * New​ ​Task​ ​is​ ​added​ ​to​ ​the​ ​Ledger
-  * Name,​ ​Owners,​ ​and​ ​Administrators​ ​Field​ ​initialized​ ​from​ ​the​ ​Transaction Task/Role​ ​Transactions
+  * Name,​ ​Owners,​ ​and​ ​Administrators​ ​Field​ ​initialized​ ​from​ ​the​ ​Transaction 
+
+# Task/Role​ ​Transactions
 
 ## AddOwner
 Add​ ​an​ ​Owner​ ​from​ ​a​ ​Role​ ​or​ ​Task 
@@ -337,8 +341,9 @@ Removes​ ​Administrators​ ​from​ ​a​ ​Role​ ​or​ ​Task
 * The​ ​User​ ​is​ ​removed​ ​from​ ​the​ ​Role​ ​or​ ​Task​ ​administrator​ ​list.
 * The​ ​Role​ ​or​ ​Task​ ​is​ ​removed​ ​from​ ​the​ ​Users​ ​OwnerOf​ ​list.
  
-## User​ ​Transactions 
-### UserCreate
+# User​ ​Transactions 
+
+## UserCreate
 
 ### Data​ ​Fields
 * Name​ ​(String)
@@ -378,7 +383,7 @@ transaction.
 * When​ ​approved
   * The​ ​user’s​ ​manager​ ​field​ ​is​ ​updated​ ​to​ ​the​ ​new​ ​manager
 
-## Request​ ​Transactions 
+# Request​ ​Transactions 
 
 ## RequestApprove
 Approve​ ​a​ ​pending​ ​request 
