@@ -1,6 +1,6 @@
 # Hyperledger Sawtooth NEXT Directory
 
-# Role​ ​Based​ ​Access Control​ ​Data​ ​and​ ​Transactions Specification
+# Role Based Access Control ​Data​ ​and​ ​Transactions Specification
 
 ## Introduction
 This​ ​document​ ​describes​ ​the​ ​Role​ ​Based​ ​Access​ ​Control​ ​(RBAC)​ ​mapping​ ​onto​ ​the​ ​Sawtooth Ledger.​ ​Including​ ​the​ ​Data​ ​object​ ​definitions,​ ​transactions​ ​that​ ​operate​ ​on​ ​that​ ​data,​ ​and​ ​the rules​ ​governing​ ​the​ ​transactions.
@@ -8,19 +8,19 @@ This​ ​document​ ​describes​ ​the​ ​Role​ ​Based​ ​Acces
 ## Core​ ​Concepts
 The​ ​RBAC​ ​system​ ​is​ ​made​ ​of​ ​three​ ​core​ ​data​ ​objects,​ ​Users,​ ​Tasks,​ ​and​ ​Roles.
 
-A User​ is ​defined as​ ​an​ ​individual​ ​in​ ​the​ ​system​ ​that​ ​is​ ​granted​ ​permissions​ ​based​ ​on​ ​the​ ​Roles​ ​they​ ​are members​ ​of.​ ​​ ​Users​ ​in​ ​the​ ​system​ ​are​ ​identified​ ​by​ ​their​ ​public​ ​keys,​ ​signing​ ​a​ ​transaction​ ​is​ ​the users​ ​authorization​ ​of​ ​that​ ​transaction​ ​to​ ​be​ ​processed​ ​in​ ​the​ ​system.
+A User​ is ​defined as​ ​an​ ​individual​ ​in​ ​the​ ​system​ ​that​ ​is​ ​granted​ ​permissions​ ​based​ ​on​ ​the​ ​Roles​ ​they​ ​are members​ ​of.​ ​​ ​Users​​ ​are​ ​identified​ ​by​ ​their​ ​public​ ​keys,​ ​signing​ ​a​ ​transaction​ ​is​ ​the users​ ​authorization​ ​of​ ​that​ ​transaction​ ​to​ ​be​ ​processed​ ​in​ ​the​ ​system.
 
 Tasks​ ​describe​ ​permissions​ ​in​ ​the​ ​system.​ ​Tasks​ ​maintain​ ​a​ ​list​ ​of​ ​Roles​ ​in​ ​the​ ​system​ ​that​ ​are authorized​ ​to​ ​to​ ​perform​ ​that​ ​task(i.e.​ ​be​ ​granted​ ​that​ ​permission).​ ​This​ ​system​ ​could​ ​be implemented​ ​with​ ​groups​ ​serving​ ​the​ ​role​ ​dual​ ​role​ ​of​ ​defining​ ​permission​ ​grants​ ​and​ ​grouping of​ ​members.​ ​We​ ​found​ ​it​ ​to​ ​be​ ​conceptually​ ​cleaner​ ​to​ ​separate​ ​permission​ ​granting​ ​from​ ​the grouping​ ​of​ ​permissions​ ​to​ ​imparting​ ​permissions.
 
-Roles​ ​are​ ​hierarchical​ ​grouping​ ​of​ ​Users​ ​and​ ​Tasks.​ ​Roles​ ​maintain​ ​a​ ​list​ ​of​ ​Tasks​ ​they​ ​are​ ​a member​ ​of,​ ​this​ ​is​ ​the​ ​set​ ​of​ ​permissions​ ​the​ ​role​ ​imparts​ ​to​ ​its​ ​members.​ ​Roles​ ​also​ ​maintain​ ​a list​ ​of​ ​Users​ ​that​ ​are​ ​members,​ ​these​ ​members​ ​are​ ​granted​ ​permissions​ ​to​ ​perform.​ ​Roles​ ​are able​ ​to​ ​join​ ​other​ ​roles​ ​and​ ​be​ ​members​ ​of​ ​those​ ​roles,​ ​this​ ​imparts​ ​all​ ​of​ ​the​ ​permission​ ​from the​ ​Parent​ ​role​ ​to​ ​the​ ​member​ ​role.
+Roles​ ​are​ ​a hierarchical​ ​grouping​ ​of​ ​Users​ ​and​ ​Tasks.​ ​Roles​ ​maintain​ ​a​ ​list​ ​of​ ​Tasks​ ​they​ ​are​ ​a member​ ​of,​ ​this​ ​is​ ​the​ ​set​ ​of​ ​permissions​ ​the​ ​role​ ​imparts​ ​to​ ​its​ ​members.​ ​Roles​ ​also​ ​maintain​ ​a list​ ​of​ ​Users​ ​that​ ​are​ ​members,​ ​these​ ​members​ ​are​ ​granted​ ​permissions​ ​to​ ​perform.​ ​Roles​ ​are able​ ​to​ ​join​ ​other​ ​roles​ ​and​ ​be​ ​members​ ​of​ ​those​ ​roles,​ ​this​ ​imparts​ ​all​ ​of​ ​the​ ​permission​ ​from the​ ​Parent​ ​role​ ​to​ ​the​ ​member​ ​role.
 
 ## User​ ​Responsibilities
 Roles​ ​and​ ​Tasks​ ​have​ ​two​ ​types​ ​of​ ​manager​ ​object:​ ​Administrators​ ​and​ ​Owners.
 
-Owners​ ​are​ ​responsible​ ​for​ ​approving​ ​the​ ​membership​ ​of​ ​the​ ​Object​ ​they​ ​administer. Administrators​ ​are​ ​responsible​ ​for​ ​approving​ ​Owner​ ​and​ ​Administrator​ ​changes.​ ​In​ ​the​ ​case​ ​of Roles​ ​Administrators​ ​are​ ​responsible​ ​for​ ​proposing​ ​Task​ ​membership​ ​for​ ​the​ ​Role,​ ​which​ ​then must​ ​be​ ​approved​ ​by​ ​a​ ​Task​ ​owner.
+Owners​ ​are​ ​responsible​ ​for​ ​approving​ ​the​ ​membership​ ​of​ ​the​ ​Object​ ​they​ ​administer. Administrators​ ​are​ ​responsible​ ​for​ ​approving​ ​Owner​ ​and​ ​Administrator​ ​changes.​ ​In​ ​the​ ​case​ ​of Roles​, ​Administrators​ ​are​ ​responsible​ ​for​ ​proposing​ ​Task​ ​membership​ ​for​ ​the​ ​Role,​ ​which​ ​then must​ ​be​ ​approved​ ​by​ ​a​ ​Task​ ​Owner
 
 The​ ​approval​ ​process​ ​for​ ​any​ ​action​ ​(requiring​ ​approval)​ ​in​ ​this​ ​POC​ ​is​ ​single​ ​approval.
-Additionally​ ​Users​ ​Managers​ ​can​ ​approve​ ​requests​ ​on​ ​behalf​ ​of​ ​the​ ​user.​ ​This​ ​approval​ ​right flows​ ​up​ ​the​ ​management​ ​chain,​ ​ie​ ​the​ ​users​ ​managers​ ​manager​ ​can​ ​approve​ ​a​ ​request​ ​for​ ​the user.​ ​​ ​This​ ​is​ ​envisioned​ ​as​ ​a​ ​coverage​ ​and​ ​business​ ​continuity​ ​support.​ ​So​ ​that​ ​users​ ​needing permissions​ ​granted​ ​have​ ​a​ ​clear​ ​path​ ​of​ ​escalation​ ​to​ ​get​ ​the​ ​approval​ ​done​ ​in​ ​the​ ​absence​ ​of the​ ​normal​ ​review​ ​process.
+Additionally​, ​Users​ ​Managers​ ​can​ ​approve​ ​requests​ ​on​ ​behalf​ ​of​ ​the​ ​user.​ ​This​ ​approval​ ​right flows​ ​up​ ​the​ ​management​ ​chain,​ ​ie​ ​the​ ​users​ ​managers​ ​manager​ ​can​ ​approve​ ​a​ ​request​ ​for​ ​the user.​ ​​ ​This​ ​is​ ​envisioned​ ​as​ ​a​ ​coverage​ ​and​ ​business​ ​continuity​ ​support.​ ​So​ ​that​ ​users​ ​needing permissions​ ​granted​ ​have​ ​a​ ​clear​ ​path​ ​of​ ​escalation​ ​to​ ​get​ ​the​ ​approval​ ​done​ ​in​ ​the​ ​absence​ ​of the​ ​normal​ ​review​ ​process.
 
 ## Object​ ​Metadata
 All​ ​of​ ​the​ ​Ledger​ ​objects​ ​will​ ​support​ ​metadata​ ​that​ ​will​ ​be​ ​an​ ​stored​ ​on​ ​the​ ​object.​ ​This metadata​ ​is​ ​for​ ​the​ ​consumption​ ​of​ ​the​ ​client​ ​and​ ​will​ ​not​ ​be​ ​parsed,​ ​indexed,​ ​or​ ​acted​ ​on​ ​by​ ​the Transaction​ ​Family.
@@ -122,7 +122,7 @@ Requests​ ​are​ ​referenced​ ​by​ ​the​ ​identifier​ ​(s
     * User​ ​who​ ​submitted​ ​the​ ​request
   * Change
     * Description
-      * Human​ ​description​ ​of​ ​change​ ​to​ ​be​ ​made
+      * Human​ ​description​ ​of​ ​the change​ ​to​ ​be​ ​made
       * For​ ​example:​ ​“Add​ ​Bob​ ​to​ ​Inatec​ ​printer​ ​administrator's​ ​task.”
     * ChangeData
       * State​ ​need​ ​to​ ​apply​ ​that​ ​change​ ​to​ ​the​ ​Ledger
