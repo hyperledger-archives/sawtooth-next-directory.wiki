@@ -8,7 +8,7 @@ This​ ​document​ ​describes​ ​the​ ​Role​ ​Based​ ​Acces
 ## Core​ ​Concepts
 The​ ​RBAC​ ​system​ ​is​ ​made​ ​of​ ​three​ ​core​ ​data​ ​objects,​ ​Users,​ ​Tasks,​ ​and​ ​Roles.
 
-User​ ​define​ ​an​ ​individual​ ​in​ ​the​ ​system​ ​that​ ​is​ ​granted​ ​permissions​ ​based​ ​on​ ​the​ ​Roles​ ​they​ ​are members​ ​of.​ ​​ ​Users​ ​in​ ​the​ ​system​ ​are​ ​identified​ ​by​ ​their​ ​public​ ​keys,​ ​signing​ ​a​ ​transaction​ ​is​ ​the users​ ​authorization​ ​of​ ​that​ ​transaction​ ​to​ ​be​ ​processed​ ​in​ ​the​ ​system.
+A User​ is ​defined as​ ​an​ ​individual​ ​in​ ​the​ ​system​ ​that​ ​is​ ​granted​ ​permissions​ ​based​ ​on​ ​the​ ​Roles​ ​they​ ​are members​ ​of.​ ​​ ​Users​ ​in​ ​the​ ​system​ ​are​ ​identified​ ​by​ ​their​ ​public​ ​keys,​ ​signing​ ​a​ ​transaction​ ​is​ ​the users​ ​authorization​ ​of​ ​that​ ​transaction​ ​to​ ​be​ ​processed​ ​in​ ​the​ ​system.
 
 Tasks​ ​describe​ ​permissions​ ​in​ ​the​ ​system.​ ​Tasks​ ​maintain​ ​a​ ​list​ ​of​ ​Roles​ ​in​ ​the​ ​system​ ​that​ ​are authorized​ ​to​ ​to​ ​perform​ ​that​ ​task(i.e.​ ​be​ ​granted​ ​that​ ​permission).​ ​This​ ​system​ ​could​ ​be implemented​ ​with​ ​groups​ ​serving​ ​the​ ​role​ ​dual​ ​role​ ​of​ ​defining​ ​permission​ ​grants​ ​and​ ​grouping of​ ​members.​ ​We​ ​found​ ​it​ ​to​ ​be​ ​conceptually​ ​cleaner​ ​to​ ​separate​ ​permission​ ​granting​ ​from​ ​the grouping​ ​of​ ​permissions​ ​to​ ​imparting​ ​permissions.
 
