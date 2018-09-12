@@ -42,7 +42,8 @@ These​ ​tasks​ ​grant​ ​the​ ​permissions​ ​their​ ​name
 The​ ​System​ ​Roles​ ​are:
 * “System​ ​Administrator”
   * Is​ ​a​ ​member​ ​of​ ​all​ ​the​ ​system​ ​Tasks​ ​and​ ​cannot​ ​be​ ​removed​ ​from​ ​them.
-  * Cannot​ ​be​ ​deleted. The​ ​System​ ​User​ ​is:
+  * Cannot​ ​be​ ​deleted. 
+The​ ​System​ ​User​ ​is:
 * “System​ ​Administrator”
   * This​ ​user​ ​can​ ​approve​ ​any​ ​request.
   * Cannot​ ​be​ ​deleted
@@ -73,7 +74,7 @@ Users​ ​will​ ​be​ ​identified​ ​in​ ​the​ ​Ledger​ �
 A​ ​grouping​ ​of​ ​users​ ​that​ ​are​ ​imparted​ ​the​ ​permissions​ ​based​ ​on​ ​a​ ​list​ ​of​ ​Tasks​ ​this​ ​Role​ ​is​ ​a member​ ​of.
   
 ### Identifier
-Role​ ​are​ ​referenced​ ​by​ ​the​ ​identifier​ ​(signature)​ ​of​ ​the​ ​RoleCreate​ ​transaction​ ​that​ ​add​ ​it​ ​to​ ​the Ledger.
+A Role​ ​is​ ​referenced​ ​by​ ​the​ ​identifier​ ​(signature)​ ​of​ ​the​ ​RoleCreate​ ​transaction​ ​that​ ​add​s ​it​ ​to​ ​the Ledger.
 
 ### Data​ ​Fields
 * Name​ ​(String)
@@ -97,7 +98,7 @@ Role​ ​are​ ​referenced​ ​by​ ​the​ ​identifier​ ​(signa
 A​ ​task​ ​defines​ ​a​ ​specific​ ​permission​ ​granted​ ​to​ ​Users​ ​that​ ​have​ ​inherited​ ​that​ ​task​ ​through​ ​roles they​ ​are​ ​members​ ​of.
 
 ### Identifier
-Tasks​ ​are​ ​referenced​ ​by​ ​the​ ​identifier​ ​(signature)​ ​of​ ​the​ ​TaskCreate​ ​transaction​ ​that​ ​add​ ​it​ ​to​ ​the ledger.
+A Task​ is​ ​referenced​ ​by​ ​the​ ​identifier​ ​(signature)​ ​of​ ​the​ ​TaskCreate​ ​transaction​ ​that​ ​add​s ​it​ ​to​ ​the ledger.
 
 ### Data​ ​Fields
 * Name​ ​(String)
@@ -115,7 +116,7 @@ Tasks​ ​are​ ​referenced​ ​by​ ​the​ ​identifier​ ​(sign
 An​ ​action​ ​that​ ​has​ ​been​ ​requested​ ​that​ ​needs​ ​to​ ​be​ ​approved​ ​prior​ ​to​ ​the​ ​change​ ​being committed​ ​to​ ​the​ ​Ledger​ ​Object.
 
 ### Identifier
-Requests​ ​are​ ​referenced​ ​by​ ​the​ ​identifier​ ​(signature)​ ​of​ ​the​ ​transaction​ ​that​ ​add​ ​it​ ​to​ ​the​ ​Ledger.
+A Request​ ​is​ ​referenced​ ​by​ ​the​ ​identifier​ ​(signature)​ ​of​ ​the​ ​transaction​ ​that​ ​add​s ​it​ ​to​ ​the​ ​Ledger.
 
 ### Data​ ​Fields
   * Initiator​ ​(User)
