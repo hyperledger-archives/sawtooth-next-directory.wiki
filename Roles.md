@@ -2,7 +2,7 @@
 
 ## Configuration
 
-## Admins
+## Admins (SysAdmin)
 * Delete Role
 * Add Owners
 * Remove Owners
