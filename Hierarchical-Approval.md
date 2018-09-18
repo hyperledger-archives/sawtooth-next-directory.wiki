@@ -74,7 +74,16 @@ Is a revocation tracked separately from a removal?
 
 ### Configuration
 
+* Global Configuration
+* Role Level Configuration (No T-Mobile Use Case)
+
+* Downstream Visibility by Upstream
+* Downstream Permissions
+
 * Allow/Disallow Hierarchical Approval
 * Max Levels for Hierarchical Approval
+* Approval Thresholds (Single, All, Multiple, Threshold)
+* Approval Notifications
+* Approval Revocations
 
 
