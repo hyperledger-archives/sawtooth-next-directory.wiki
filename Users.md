@@ -48,6 +48,9 @@
 Until the app has other methods of notifications (e.g. SMS or Push notifications to a mobile app),
 email will need to be a required data field.
 
+* Secondary Email (allow external addresses?)
+
+
 ## Username - required
 
 Allow configuration of username === email
@@ -65,6 +68,8 @@ Change to first name and last name fields? (Probably, so we can show Last, First
 
 Add complexity requirements.
 
+Expiration policy?
+
 Required if local auth is configured. Not required if an Authentication provider is configured (e.g. OAUTH providers).
 
 ### Manager
@@ -74,6 +79,8 @@ Should be required, except for the CEO?
 Can be delegated or re-assigned (e.g. manager in directory does not reflect reality).
 
 Circular reference check (don't allow circular reference)
+
+Multiple Managers?
 
 
 ### User Type
@@ -248,4 +255,24 @@ Drill down
 * Delegations
 * Change User Status
 * Vacations
+
+## Notifications
+
+* Activity
+* Approval Requires
+* Direct Reports activity
+* Direct Reports approvals required
+
+## Revocations
+
+* Revoke Membership of Direct Reports?
+
+## Access Logging
+
+* Date
+* IP
+* Device?
+* Location?
+* Session?
+* On-Chain or Off-chain logging? (configurable?)
 
