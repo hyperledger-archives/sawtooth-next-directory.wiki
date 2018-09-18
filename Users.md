@@ -225,5 +225,27 @@ Permanent Delegation
 
 Delegate direct reports (manager reassignment?)
 
+### Logout
 
+### View
+
+Roles/Packs (owner of)
+Roles/Packs (admin of)
+Roles/Packs (member of)
+
+Direct Reports (manager of)
+Drill down
+
+## Settings
+
+* Notification Settings
+
+
+## Approvals
+
+* New User
+* Manager Assignment
+* Delegations
+* Change User Status
+* Vacations
 
