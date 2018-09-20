@@ -26,7 +26,7 @@ git fetch upstream
 
 git checkout master
 
-git merge upstream/master
+git rebase upstream/master
 
 git push
 
@@ -50,6 +50,10 @@ More information
 [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
 
 ### 10. Rebase the commit
+
+git fetch upstream
+
+git rebase upstream/master
 
 ### 11. Squash the commit (if more than one)
 
