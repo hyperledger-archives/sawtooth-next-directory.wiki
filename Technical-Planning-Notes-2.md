@@ -87,3 +87,29 @@ Hard Active Directory sync (T-Mobile)
 * Temporary + Hierarchical
 * Permanent + Hierarchical
 * Delegator's hierarchy can still approve
+* No approvals on delegations
+* Notify delegate of delegation
+* Require Opt-In by delegate
+* No Re-delegation
+
+## User Types
+* Internal (FTE's) (T-Mobile employee identifier)
+* ? (Temps / Contractors)
+* External (vendors)
+* No current rules @ T-Mobile with regards to Role membership and delegation
+* Investigate configuration options
+* special case: Service Accounts (see Service Accounts)
+
+## Service Accounts
+* SVC_ naming convention
+* No Email
+* Cannot be delegated to
+* Request on behalf of
+
+## Request on Behalf Of
+* Anyone can request access on behalf of another user
+
+## User Vacations
+
+
+## User Deletion
