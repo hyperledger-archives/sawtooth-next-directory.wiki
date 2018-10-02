@@ -32,8 +32,16 @@ Role Membership
   * Hard AD Sync
   * Soft AD Sync
 
-T-Mobile AD
+T-Mobile
 * Mirror AD environment for dev/testing
+* Azure AD
+* LDAP AD
+* Work Day
+* Field Glass
+* (Wants to have single object for an individual forever)
+* (Master identity)
+* Presently duplication can happen, wish to avoid
+
 
 Active Directory
 * Users get created when they show up in AD
@@ -110,6 +118,28 @@ Hard Active Directory sync (T-Mobile)
 * Anyone can request access on behalf of another user
 
 ## User Vacations
+* No Info in AD
+  * Vacation Days
+  * Extended Vacations
+  * Sabbaticals
+* NEXT and setup vacation (delegation)
+* Boss can't delegate on behalf of direct report? (partial delegation may handle this)
 
+## Partial Delegation
+* Delegate individual role approvals
+* Delegate a descendant's roles or *
 
 ## User Deletion
+* Disabled Organization Unit (OU) (Active Directory)
+* -> Disable in NEXT
+* User is disabled, manager receives notifications
+* Remove users from roles? (or filter disabled users)
+* Restore previously disabled user?
+* Option to Restore Clean?
+
+## User Merge
+* No - Backlog - Future TBD
+* Automatic merge on email
+* T-Mobile should never re-use emails
+
+
