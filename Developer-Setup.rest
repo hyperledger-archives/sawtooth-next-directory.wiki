@@ -81,5 +81,5 @@ Once again this will be using PyCharm as an example.  This is to unite all pep8 
  4. For path to executable put the path to you virtual env's pylint (i.e. ENV/bin/pylint)
  5. For Arguments put --rcfile=setup.cfg
 
-You are now done.  If you want it easily available for selection under External tools got to http://pylint.pycqa.org/en/latest/user_guide/ide-integration.html#pylint-in-pycharm and follow the section 'Using External Tools'
+You are now done.  If you want it easily available for selection under External tools go to http://pylint.pycqa.org/en/latest/user_guide/ide-integration.html#pylint-in-pycharm and follow the section 'Using External Tools'
   
