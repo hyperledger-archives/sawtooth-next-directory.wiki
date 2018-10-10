@@ -12,7 +12,13 @@ On Mac:
 `Automake <http://brewformulas.org/Automake>`_:
 ::
     brew install automake
-Python3
+`Libtool <brew install libtool>`_:
+::
+    brew install libtool
+`Pkg-config <http://brewformulas.org/Pkg-config>`_:
+::
+    brew install pkg-config
+Python3.7
 
 Setup your virtualenv
 =====================
