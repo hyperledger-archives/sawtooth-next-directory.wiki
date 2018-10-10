@@ -2,7 +2,7 @@
 Developer Setup
 ================
 
-The purpose of this document is to get all developers on the same page for development when beginning so all dependancies install properly in a virtual environment and all IDE interpreters run off the same environment.
+The purpose of this document is to get all developers on the same page for development when beginning so all dependencies install properly in a virtual environment and all IDE interpreters run off the same environment.
 
 -------------
 Prerequisites
