@@ -18,6 +18,8 @@ On Mac:
 `Pkg-config <http://brewformulas.org/Pkg-config>`_:
 ::
     brew install pkg-config
+If pkg-config gives a symlink error follow the steps for overwrite and re-establish
+
 Python3.7
 
 Setup your virtualenv
