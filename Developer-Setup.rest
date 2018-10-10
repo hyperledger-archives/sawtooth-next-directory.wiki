@@ -33,7 +33,7 @@ You now should have a folder named ENV in the sawtooth-next-directory folder.  I
 
 Working in your virtualenv
 ==========================
-To have a stable virtualenv for your project all of your dependancies or necessary environmental variables should be installed or sourced when the ENV is active.
+To have a stable virtualenv for your project all of your dependencies or necessary environment variables should be installed or sourced when the ENV is active.
 
 To activate be in the top level folder and run:
 ::
