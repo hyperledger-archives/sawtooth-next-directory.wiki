@@ -58,7 +58,7 @@ If you receive errors with a permission denied error with directory creation run
 
 You should now have all dependancies installed within your virtualenv.  You can tell by running:
 ::
-    pip freeze
+    pip freeze -l
 This will list all of your installed dependancies.  You can then deactivate your env, run the same command, and see the difference
 
 IDE Interpreter setup
