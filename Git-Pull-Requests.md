@@ -89,5 +89,5 @@ If you need to add more commits to a squashed commit. (you are correcting someth
 
 If you forgot to sign your commits run:
 `git commit --amend --signoff`
-`git push --force origin <your-branch-name>
+`git push --force origin <your-branch-name>`
 
