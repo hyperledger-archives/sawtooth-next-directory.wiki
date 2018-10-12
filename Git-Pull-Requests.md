@@ -81,6 +81,7 @@ write quit from editor
 
 ### 15. Last approver does a Rebase Merge into master
 
+Click on the dropdown button next to merge button and select rebase and merge. Then click rebase and merge
 
 ### Tips:
 If you need to add more commits to a squashed commit. (you are correcting something from review or forgot to add something) run `git commit -s --amend`
