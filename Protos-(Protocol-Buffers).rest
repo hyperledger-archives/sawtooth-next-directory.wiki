@@ -1,6 +1,3 @@
-======
-Protos (Protocol Buffers)
-======
 The project uses `protocol buffers <https://developers.google.com/protocol-buffers/>`_ to carry out messaging between backend components. In order to leverage them in the code, they must be compiled first from protos/[schema].proto to [target]/protobuf/[schema]_pb2.py
 
 Protobuf folders were committed to the repository to eliminate pathing issues in the IDE, and to avoid confusion around their absence upon project checkout. 
