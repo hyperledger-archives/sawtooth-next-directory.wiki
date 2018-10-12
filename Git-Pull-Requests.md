@@ -14,8 +14,6 @@ Fork it to your username: https://github.com/{username}/sawtooth-next-directory
 
 ### 3. Add the main repo as an upstream so you can keep your fork up-to-date
 
-`git remote -v`
-
 `git remote add upstream https://github.com/hyperledger/sawtooth-next-directory`
 
 `git remote -v`
@@ -54,7 +52,7 @@ More information
 
 `git rebase upstream/master`
 
-### 11. Squash the commit (if more than one)
+### 11. Squash unnecessary commits (if any)
 
 `git rebase -i master`
 This will put you into vim with all of your commits listed at the top like so:
@@ -64,16 +62,16 @@ pick <git hash> 'This is commit message 2'
 pick <git hash> 'This is commit message 3'
 pick <git hash> 'This is commit message 4'
 ```
-Go into insert mode and change all-but-one from 'pick' to 'squash':
+Go into insert mode and fixup or squash extraneous commits:
 ```
 pick <git hash> 'This is commit message 1'
-squash <git hash> 'This is commit message 2'
+fixup <git hash> 'This is commit message 2'
 squash <git hash> 'This is commit message 3'
-squash <git hash> 'This is commit message 4'
+pick <git hash> 'This is commit message 4'
 ```
 write quit from editor
 
-### 12. Push the commit the feature branch on your fork of Github
+### 12. Push the feature branch to your fork of Github
 
 `git push origin <your-branch-name>`
 
