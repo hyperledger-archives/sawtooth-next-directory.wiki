@@ -64,7 +64,7 @@ pick <git hash> 'This is commit message 2'
 pick <git hash> 'This is commit message 3'
 pick <git hash> 'This is commit message 4'
 ```
-Go into insert mode and change all, but one from 'pick' to 'squash':
+Go into insert mode and change all-but-one from 'pick' to 'squash':
 ```
 pick <git hash> 'This is commit message 1'
 squash <git hash> 'This is commit message 2'
