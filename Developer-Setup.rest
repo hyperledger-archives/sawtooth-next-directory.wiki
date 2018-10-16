@@ -54,7 +54,7 @@ To activate your venv, run command from your root directory:
 MAC
 ::
      source ENV/bin/activate
-PC
+Windows
 ::
      source ./ENV/scripts/activate
 
