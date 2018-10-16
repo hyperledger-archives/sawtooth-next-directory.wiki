@@ -11,7 +11,7 @@ Python 3.7 and pip are installed: https://www.python.org/downloads/
 
 Docker and docker-compose are installed: https://docs.docker.com/docker-for-windows/install/
 
-Automake (Compilation helper): 
+Automake (compilation helper): 
 
 Mac/Linux: http://brewformulas.org/Automake
 ::
@@ -22,14 +22,14 @@ Mac/Linux: http://brewformulas.org/Automake
 
 Windows: http://gnuwin32.sourceforge.net/packages/automake.htm
 
-`Libtool <brew install libtool>`_:
+Libtool (portable compiled library helper)
 ::
     # Mac:
     brew install libtool
     # Linux:
     apt-get install libtool
-Windows:
-http://gnuwin32.sourceforge.net/packages/libtool.htm
+
+Windows: http://gnuwin32.sourceforge.net/packages/libtool.htm
 
 `Pkg-config <http://brewformulas.org/Pkg-config>`_:
 ::
