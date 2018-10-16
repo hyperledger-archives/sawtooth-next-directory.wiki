@@ -11,12 +11,15 @@ Python 3.7 and pip are installed: https://www.python.org/downloads/
 
 Docker and docker-compose are installed: https://docs.docker.com/docker-for-windows/install/
 
-Compliation helper: `Automake <http://brewformulas.org/Automake>`_:
+Automake (Compilation helper): 
+
+`Mac/Linux <http://brewformulas.org/Automake>`_:
 ::
     # Mac:
     brew install automake
     # Linux:
     apt-get install automake
+
 Windows:
 http://gnuwin32.sourceforge.net/packages/automake.htm
 
