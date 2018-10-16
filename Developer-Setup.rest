@@ -10,19 +10,19 @@ Prerequisites
 Python 3.7 and pip are installed: https://www.python.org/downloads/
 Docker and docker-compose are installed: https://docs.docker.com/docker-for-windows/install/
 
-On Windows: Continue. Skip this step. TODO:// Fill in
-
-On Mac: 
-
 `Automake <http://brewformulas.org/Automake>`_:
 ::
+    # Mac:
     brew install automake
 `Libtool <brew install libtool>`_:
 ::
+    # Mac:
     brew install libtool
 `Pkg-config <http://brewformulas.org/Pkg-config>`_:
 ::
+    # Mac:
     brew install pkg-config
+
 If pkg-config gives a symlink error follow the steps for overwrite and re-establish
 
 
@@ -36,7 +36,7 @@ Setup your virtualenv
  1. Navigate to the top level of the project (sawtooth-next-directory)
  2. Run the following:
     ::
-         python3 -m venv ENV
+         python3.7 -m venv ENV
 You now should have a folder named ENV in the sawtooth-next-directory folder.  It will automatically be ignored by the .gitignore.  This is your virtualenv for the project.
 
 Working in your virtualenv
