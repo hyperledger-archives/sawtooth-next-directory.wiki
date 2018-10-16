@@ -10,6 +10,7 @@ When would I need to autogenerate?
 2. When calling ./bin/build -p it is an explicit call for autogeneration.
 
 *note* In order to run protogen directly, you will need to have associated pip dependencies installed:
+
 `python -m pip install grpcio-tools googleapis-common-protos`
 
 
