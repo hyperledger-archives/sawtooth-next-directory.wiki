@@ -42,9 +42,16 @@ Working in your virtualenv
 ==========================
 To have a stable virtualenv for your project all of your dependencies or necessary environment variables should be installed or sourced when the ENV is active.
 
-To activate be in the top level folder and run:
+To activate your venv, run command from your root directory:
+
+MAC
 ::
      source ENV/bin/activate
+PC
+::
+     ./ENV/bin/activate.bat
+
+
 You should now see '(ENV)' at the beginning of your terminal command line.  This indicates you are in your ENV.
 
 To deactivate run the following:
