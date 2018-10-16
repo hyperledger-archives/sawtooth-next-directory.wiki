@@ -8,6 +8,7 @@ The purpose of this document is to get all developers on the same page for devel
 Prerequisites
 -------------
 Python 3.7 and pip are installed: https://www.python.org/downloads/
+Docker and docker-compose are installed: https://docs.docker.com/docker-for-windows/install/
 
 On Windows: Continue. Skip this step. TODO:// Fill in
 
