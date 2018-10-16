@@ -56,7 +56,7 @@ MAC
      source ENV/bin/activate
 PC
 ::
-     source activate ENV
+     source ./ENV/scripts/activate
 
 You should now see '(ENV)' at the beginning of your terminal command line.  This indicates you are in your ENV.
 
