@@ -7,6 +7,10 @@ The purpose of this document is to get all developers on the same page for devel
 -------------
 Prerequisites
 -------------
+Python 3.7 and pip are installed: https://www.python.org/downloads/
+
+On Windows: Continue. Skip this step. TODO:// Fill in
+
 On Mac: 
 
 `Automake <http://brewformulas.org/Automake>`_:
@@ -19,6 +23,9 @@ On Mac:
 ::
     brew install pkg-config
 If pkg-config gives a symlink error follow the steps for overwrite and re-establish
+
+
+
 
 Python3.7
 
