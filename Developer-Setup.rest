@@ -49,8 +49,7 @@ MAC
      source ENV/bin/activate
 PC
 ::
-     ./ENV/bin/activate.bat
-
+     source activate ENV
 
 You should now see '(ENV)' at the beginning of your terminal command line.  This indicates you are in your ENV.
 
