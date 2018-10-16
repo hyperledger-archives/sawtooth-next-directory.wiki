@@ -13,15 +13,14 @@ Docker and docker-compose are installed: https://docs.docker.com/docker-for-wind
 
 Automake (Compilation helper): 
 
-`Mac/Linux <http://brewformulas.org/Automake>`_:
+Mac/Linux: http://brewformulas.org/Automake
 ::
     # Mac:
     brew install automake
     # Linux:
     apt-get install automake
 
-Windows:
-http://gnuwin32.sourceforge.net/packages/automake.htm
+Windows: http://gnuwin32.sourceforge.net/packages/automake.htm
 
 `Libtool <brew install libtool>`_:
 ::
