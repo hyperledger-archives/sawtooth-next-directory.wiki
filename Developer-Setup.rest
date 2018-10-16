@@ -16,21 +16,27 @@ Docker and docker-compose are installed: https://docs.docker.com/docker-for-wind
     brew install automake
     # Linux:
     apt-get install automake
-    # Windows:
+Windows:
+http://gnuwin32.sourceforge.net/packages/automake.htm
+
 `Libtool <brew install libtool>`_:
 ::
     # Mac:
     brew install libtool
     # Linux:
     apt-get install libtool
-    # Windows:
+Windows:
+http://gnuwin32.sourceforge.net/packages/libtool.htm
+
 `Pkg-config <http://brewformulas.org/Pkg-config>`_:
 ::
     # Mac:
     brew install pkg-config
     # Linux:
     apt-get install pkg-config
-    # Windows:
+Windows:
+https://stackoverflow.com/questions/1710922/how-to-install-pkg-config-in-windows#comment24027361_1711338
+Download the three files in the answer and add them to your path
 
 If pkg-config gives a symlink error follow the steps for overwrite and re-establish
 
