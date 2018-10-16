@@ -9,4 +9,7 @@ When would I need to autogenerate?
 1. When you make changes to a proto message schema (ie adding a new field to the message).
 2. When calling ./bin/build -p it is an explicit call for autogeneration.
 
+*note* In order to run protogen directly, you will need to have associated pip dependencies installed:
+`python -m pip install grpcio-tools googleapis-common-protos`
+
 
