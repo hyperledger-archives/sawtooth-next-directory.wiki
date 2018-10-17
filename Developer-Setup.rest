@@ -7,8 +7,7 @@ The purpose of this document is to get all developers on the same page for devel
 Windows users: The files in this repo use unix-style line wraps. Ensure you have git configured such that it
 checks out/commits with newlines as-is: 
 
-:: 
-    git config core.autocrlf
+`git config core.autocrlf`
 
 -------------
 Prerequisites
