@@ -3,6 +3,8 @@ The processes documented here is the standard protocol for the creation/movement
 # Issue Tracking
 The project board for tickets can be found in the Zenhub account here: https://app.zenhub.com/workspace/o/hyperledger/sawtooth-next-directory/boards?filterLogic=any&activeFilters=assignees&repos=111021627
 
+If you need to request access to Zenhub do so through the chat channel.
+
 The board is used to track the progress of each Github issue.  There are 6 columns:
 1. Backlog
 2. Groomed
