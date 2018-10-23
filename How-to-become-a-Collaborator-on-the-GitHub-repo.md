@@ -22,5 +22,5 @@ Membership in this team is required to have permissions to collaborate on the "s
 Thanks!
 
 
-If you are going to contribute, please review our [Issue Process]() and out [PR Process](https://github.com/hyperledger/sawtooth-next-directory/wiki/Git-Pull-Requests)
+If you are going to contribute, please review our [Issue Process](https://github.com/hyperledger/sawtooth-next-directory/wiki/Git-Issue-Ticketing-Process) and out [PR Process](https://github.com/hyperledger/sawtooth-next-directory/wiki/Git-Pull-Requests)
 
