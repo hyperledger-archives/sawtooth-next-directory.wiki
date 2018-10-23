@@ -1,5 +1,3 @@
-# Git Issue/Ticketing Process
-
 The processes documented here is the standard protocol for the creation/movement/closing of tickets for the Sawtooth Next Directory Project.
 
 # Issue Tracking
@@ -31,12 +29,10 @@ The board is used to track the progress of each Github issue.  There are 6 colum
 3. Fill out the title field with the following 'Milestone[Type] Title' where Milestone is the milestone if known (ex:S3, S4), Type is either Epic, User Story, or Task in brackets, and Title is a short phrase to represent the tickets.
 4. Fill out the fields in the template of the ticket as best as possible.
 5. Click on 'Submit New Issue'
-
 The issue will now be sitting in the backlog.
 
 # Issue Progression
-
-Everything else will be done in [Zenhub](https://app.zenhub.com/workspace/o/hyperledger/sawtooth-next-directory/boards?filterLogic=any&activeFilters=assignees&repos=111021627).  The ticket you just created should be sitting in the 'Backlog' column.  
+Everything else will be done in [Zenhub](https://app.zenhub.com/workspace/o/hyperledger/sawtooth-next-directory/boards?filterLogic=any&activeFilters=assignees&repos=111021627).  The ticket you just created should be sitting in the 'Backlog' column.  You move it to the correct column based on the following criteria and by click and dragging.
 
 ### To move to the 'Groomed' column:
 1. All description details must be fleshed out in a manner where the what is to be done in this issue is understood. 
