@@ -16,6 +16,12 @@ Python 3.7 and pip are installed: https://www.python.org/downloads/
 
 Docker and docker-compose are installed: https://docs.docker.com/docker-for-windows/install/
 
+OSX-specific prerequisites:
+===============================
+
+Ensure brew is up to date
+Ensure XCode is installed and up to date
+
 Windows-specific prerequisites:
 ===============================
  1. Ensure all required drives are shared with Docker:
