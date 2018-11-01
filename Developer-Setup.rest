@@ -109,11 +109,11 @@ Prior to setting up dependancies you should activate your virtual env and have a
 
 run the following:
 ::
-    pip install -r requirements.dev.txt 
+    pip install -r requirements.txt 
 
 If you receive errors with a permission denied error with directory creation run with sudo:
 ::
-    sudo pip install -r requirements.dev.txt
+    sudo pip install -r requirements.txt
 
 You should now have all dependancies installed within your virtualenv.  You can tell by running:
 ::
