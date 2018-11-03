@@ -52,13 +52,16 @@ More information
 
 From your feature branch:
 
-// update the remotes for your upstream branch
+#### update the remotes for your upstream branch
+
 `git fetch upstream`
 
-// grab the latest changes for your upstream branch
+#### grab the latest changes for your upstream branch
+
 `git pull upstream/master`
 
-// kick off an interactive rebase
+#### kick off an interactive rebase
+
 `git rebase -i upstream/master`
 
 This will put you into vim with all of your commits listed at the top like so:
