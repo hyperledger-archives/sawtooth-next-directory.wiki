@@ -1,24 +1,26 @@
-(work-in-progress)
+Pull requests (PRs) are initiated from a branch created on your fork of the sawtooth-next-directory repository. Each feature in a PR is expected to have its commits squashed into one. When we review PRs, we check the commits to ensure they are squashed and mark PRs as "Changes Requested" when they don't meet this policy. 
 
-### 1. Fork the sawtooth-next-directory repository
+Squashing within a branch has proven to be tricky for new contributors. Below are a few (but not all) guidelines to follow while squashing your commits:
+
+### Fork the sawtooth-next-directory repository
 
 Navigate to https://github.com/hyperledger/sawtooth-next-directory and click "Fork" button in the upper-right. 
 
 Fork it to your username: https://github.com/{username}/sawtooth-next-directory
 
-### 2. Clone the forked repository on your machine
+### Clone the forked repository on your machine
 
 `git clone git@github.com:{username}/sawtooth-next-directory.git my-sawtooth-next-directory`
 
 `cd my-sawtooth-next-directory`
 
-### 3. Add the main repo as an upstream so you can keep your fork up-to-date
+### Add the main repo as an upstream so you can keep your fork up-to-date
 
 `git remote add upstream https://github.com/hyperledger/sawtooth-next-directory`
 
 `git remote -v`
 
-### 4. Keep your fork master clean and up-to-date
+### Keep your fork master clean and up-to-date
 
 `git fetch upstream`
 
@@ -28,17 +30,17 @@ Fork it to your username: https://github.com/{username}/sawtooth-next-directory
 
 `git push`
 
-### 5. Create a feature branch
+### Create a feature branch
 
 `git checkout -b feature\describe-feature`
 
 ... Make changes and test ...
 
-### 6. Add Unit Tests and Integration Tests
+### Add Unit Tests and Integration Tests
 
-### 7. Verify Changes (Build, Tests, Lint)
+### Verify Changes (Build, Tests, Lint)
 
-### 8. Commit the changes
+### Commit the changes
 
 `git commit -s -m 'Imperative wording description`
 
@@ -46,15 +48,21 @@ More information
 
 [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
 
-### 10. Rebase the commit
+### Rebasing commits within your feature branch
+Changes associated with a feature should appear in a Pull Request as one single (squashed) commit.
+Applying them as one commit makes it easier to undo them in the event they need to be reverted.
 
+From your feature branch:
+
+// update the remotes for your upstream branch
 `git fetch upstream`
 
-`git rebase upstream/master`
+// grab the latest changes for your upstream branch
+`git pull upstream/master`
 
-### 11. Squash unnecessary commits (if any)
+// kick off an interactive rebase
+`git rebase -i upstream/master`
 
-`git rebase -i master`
 This will put you into vim with all of your commits listed at the top like so:
 ```
 pick <git hash> 'This is commit message 1'
@@ -62,24 +70,33 @@ pick <git hash> 'This is commit message 2'
 pick <git hash> 'This is commit message 3'
 pick <git hash> 'This is commit message 4'
 ```
+
+The commits are listed such that they roll upwards, and can be rearranged in this view such that the message you want to display can be listed at the top. The topmost commit should be a 'pick' as squashes move upward.
 Go into insert mode and fixup or squash extraneous commits:
+
 ```
-pick <git hash> 'This is commit message 1'
-fixup <git hash> 'This is commit message 2'
-squash <git hash> 'This is commit message 3'
-pick <git hash> 'This is commit message 4'
+pick <git hash> 'Commit messages for feature/task 1'
+squash <git hash> 'Merging master... changes related to task1'
+squash <git hash> 'Fixed typo.... changes related to task1'
+pick <git hash> 'Commit messages for feature/task 2'
 ```
 write quit from editor
 
-### 12. Push the feature branch to your fork of Github
+Resolve any conflicts that occur as a result of the rebasing.
+
+If there are conflicts, and they have been resolved, your rebase is still underway. Continue it:
+
+`git rebase --continue`
+
+// push the feature branch to your fork of Github
 
 `git push origin <your-branch-name>`
 
-### 13. Make a Pull Request
+### Make a Pull Request
 
-### 14. Two reviewer must approve the pull request
+### Two reviewers must approve the pull request
 
-### 15. Last approver does a Rebase Merge into master
+### Last approver does a Rebase Merge into master
 
 Click on the dropdown button next to merge button and select rebase and merge. Then click rebase and merge
 
