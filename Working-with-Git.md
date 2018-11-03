@@ -1,3 +1,5 @@
+(Work in Progress) - Please fill in empty sections upon going through or helping others through the exercises.
+
 We use [git](https://git-scm.com/) to track revisions of the project codebase.
 
 Pull requests (PRs) are initiated from a branch created on your fork of the sawtooth-next-directory repository. Each feature in a PR is expected to have its commits squashed into one. Merging a feature as a single commit makes it easier to undo in the event it breaks the application. When we review PRs, we check the commits to ensure they are squashed and mark PRs as "Changes Requested" when they don't meet this policy. 
