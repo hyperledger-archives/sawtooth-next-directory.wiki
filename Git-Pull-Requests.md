@@ -1,4 +1,4 @@
-Pull requests (PRs) are initiated from a branch created on your fork of the sawtooth-next-directory repository. Each feature in a PR is expected to have its commits squashed into one. When we review PRs, we check the commits to ensure they are squashed and mark PRs as "Changes Requested" when they don't meet this policy. 
+Pull requests (PRs) are initiated from a branch created on your fork of the sawtooth-next-directory repository. Each feature in a PR is expected to have its commits squashed into one. Merging a feature as a single commit makes it easier to undo in the event it breaks the application. When we review PRs, we check the commits to ensure they are squashed and mark PRs as "Changes Requested" when they don't meet this policy. 
 
 Squashing within a branch has proven to be tricky for new contributors. Below are a few (but not all) guidelines to follow while squashing your commits:
 
@@ -49,8 +49,6 @@ More information
 [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
 
 ### Rebasing commits within your feature branch
-Changes associated with a feature should appear in a Pull Request as one single (squashed) commit.
-Applying them as one commit makes it easier to undo them in the event they need to be reverted.
 
 From your feature branch:
 
