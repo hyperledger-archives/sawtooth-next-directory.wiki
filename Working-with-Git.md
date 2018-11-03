@@ -52,9 +52,7 @@ More information
 
 ### Rebasing commits within your feature branch
 
-From your feature branch:
-
-#### update the remotes for your upstream branch
+#### (From your feature branch) update the remotes for your upstream branch
 
 `git fetch upstream`
 
