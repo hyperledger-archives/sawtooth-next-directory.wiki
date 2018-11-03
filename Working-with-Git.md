@@ -52,7 +52,7 @@ More information
 
 ### Rebasing commits within your feature branch
 
-#### (From your feature branch) update the remotes for your upstream branch
+#### update the remotes for your upstream branch
 
 `git fetch upstream`
 
@@ -60,7 +60,13 @@ More information
 
 `git pull upstream/master`
 
-#### kick off an interactive rebase
+#### Perform an interactive rebase
+
+(From your feature branch)
+
+`git checkout <feature_branch>`
+
+Kick off the rebase
 
 `git rebase -i upstream/master`
 
