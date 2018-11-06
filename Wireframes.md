@@ -24,10 +24,10 @@ The user is presented with a large input box to enter a mandatory message statin
 After requesting access, the request is moved to Your Requests.
 
 <a href="https://www.dropbox.com/s/s5agqkvxegxmgqd/U3.png">
-  <img src="https://www.dropbox.com/s/s5agqkvxegxmgqd/U3.png?raw=1" width="485">
+  <img src="https://www.dropbox.com/s/s5agqkvxegxmgqd/U3.png?raw=1" width="340">
 </a>
 <a href="https://www.dropbox.com/s/lkak15dha3emvce/U4.png">
-  <img src="https://www.dropbox.com/s/lkak15dha3emvce/U4.png?raw=1" width="485">
+  <img src="https://www.dropbox.com/s/lkak15dha3emvce/U4.png?raw=1" width="340">
 </a>
 
 <sub>_Your Requests (Left), Your Packs / Roles (Right)_</sub>
@@ -38,5 +38,5 @@ After approval, the requests is moved to Your Packs / Roles. A one-time notifica
 ### Packs: Awaiting Approval
 
 <a href="https://www.dropbox.com/s/1a9d9x3vpk1hopi/U5.png">
-  <img src="https://www.dropbox.com/s/1a9d9x3vpk1hopi/U5.png?raw=1" width="485">
+  <img src="https://www.dropbox.com/s/1a9d9x3vpk1hopi/U5.png?raw=1" width="340">
 </a>
