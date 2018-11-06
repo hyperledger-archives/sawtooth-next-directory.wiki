@@ -6,10 +6,10 @@ A user who navigates to NEXT Directory is shown recommended roles or recommended
 A recommended role landing page includes a short description in addition to listing the admin / members of the role.
 
 <a href="https://www.dropbox.com/s/u03weny6170jdrz/U1.png">
-  <img src="https://www.dropbox.com/s/u03weny6170jdrz/U1.png?raw=1" width="320">
+  <img src="https://www.dropbox.com/s/u03weny6170jdrz/U1.png?raw=1" width="330">
 </a>
 <a href="https://www.dropbox.com/s/catklr82oe7zfvi/U2.png">
-  <img src="https://www.dropbox.com/s/catklr82oe7zfvi/U2.png?raw=1" width="320">
+  <img src="https://www.dropbox.com/s/catklr82oe7zfvi/U2.png?raw=1" width="330">
 </a>
 
 <sub>_Recommended Roles (Left), Recommended Packs (Right)_</sub>
