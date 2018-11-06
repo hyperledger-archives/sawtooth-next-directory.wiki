@@ -19,7 +19,8 @@ In the above screens, on the right side of the viewport, a bot proactively asks 
 The user is presented with a large input box to enter a mandatory message stating the purpose of the request.
 
 ---
-### Roles: Awaiting Approval
+### Awaiting Approval
+#### Roles (Single-party Request)
 
 After requesting access, the request is moved to Your Requests.
 
@@ -34,9 +35,24 @@ After requesting access, the request is moved to Your Requests.
 
 After approval, the requests is moved to Your Packs / Roles. A one-time notification is shown.
 
----
-### Packs: Awaiting Approval
+#### Packs (Multi-party Request)
+
+After making a request, a user can have a conversation with any approver if clarifications are needed.
+
+The bot will suggest efficient ways to get a quick approval.
 
 <a href="https://www.dropbox.com/s/1a9d9x3vpk1hopi/U5.png">
   <img src="https://www.dropbox.com/s/1a9d9x3vpk1hopi/U5.png?raw=1" width="340">
 </a>
+
+---
+### Request Snapshot
+
+Gives an overview of all the pending requests and key actions an approver might take.
+
+Snapshots can be configured (daily / weekly, etc.) to notify the approver as needed.
+
+<a href="https://www.dropbox.com/s/9v0fn1f79oyg7qt/Snapshot.png">
+  <img src="https://www.dropbox.com/s/9v0fn1f79oyg7qt/Snapshot.png?raw=1" width="340">
+</a>
+
