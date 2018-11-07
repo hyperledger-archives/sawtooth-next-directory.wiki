@@ -20,7 +20,7 @@ The user is presented with a large input box to enter a mandatory message statin
 
 ---
 ### Awaiting Approval
-#### Roles (Single-party Request)
+#### Roles (Single-Party Request)
 
 After requesting access, the user is presented with the Your Requests page. The role moves from the Recommended sidebar tab to the Your Requests sidebar tab.
 
@@ -35,7 +35,7 @@ After requesting access, the user is presented with the Your Requests page. The 
 
 After approval, the requests is moved to Your Packs / Roles. A one-time notification is shown.
 
-#### Packs (Multi-party Request)
+#### Packs (Multi-Party Request)
 
 After making a request, a user can have a conversation with any approver if clarifications are needed.
 
