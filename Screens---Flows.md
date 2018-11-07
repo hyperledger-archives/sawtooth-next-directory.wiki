@@ -1,4 +1,4 @@
-# Wireframes + Flows
+# Screens + Flows
 
 ## Screens
 ### Landing
@@ -65,8 +65,6 @@ Snapshots can be configured (daily / weekly, etc.) to notify the approver as nee
 
 An approver views the categorized pending requests by either Roles or People. When viewing by People, an approver can select all requests by person and approve them all at once.
 
-By clicking on the the info icon next to a requester's avatar, an approver can get details about the requester's role and organizational hierarchy.
-
 <a href="https://www.dropbox.com/s/vt8y8muirw12u4f/A1.png">
   <img src="https://www.dropbox.com/s/vt8y8muirw12u4f/A1.png?raw=1" width="340">
 </a>
@@ -75,8 +73,20 @@ By clicking on the the info icon next to a requester's avatar, an approver can g
   <img src="https://www.dropbox.com/s/unj7gr5zotpge0u/A3.png?raw=1" width="340">
 </a>
 
-
 <sub>_Individual Requests By Person (Left), Individual Requests By Role (Right)_</sub>
+
+By clicking on the the info icon next to a requester's avatar, an approver can get details about the requester's role and organizational hierarchy.
+
+---
+### Browse
+
+Browse all packs and roles.
+
+<a href="https://www.dropbox.com/s/ccdzd1dy7bfo3xc/B1.png">
+  <img src="https://www.dropbox.com/s/ccdzd1dy7bfo3xc/B1.png?raw=1" width="520">
+</a>
+
+<sub>_Browse_</sub>
 
 ---
 
@@ -101,4 +111,4 @@ By clicking on the the info icon next to a requester's avatar, an approver can g
 ### Links
 
 * **[Wireframes (XD)](https://www.dropbox.com/s/3lmcgqi3mat7joj/XD_1.xd?dl=0)**
-* **[User Journeys for NEXT (Keynote)](https://www.dropbox.com/s/3lmcgqi3mat7joj/XD_1.xd?dl=0)**
+* **[User Journeys for NEXT (Keynote)](https://www.dropbox.com/s/tiu0ynlgscxvwyp/User%20Journeys%20for%20NEXT.key?dl=0)**
