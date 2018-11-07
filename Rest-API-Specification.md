@@ -3,8 +3,8 @@
 #### Fields
 | Property Name | Description | Type |
 | ------------- | ----------- | ---- |
-| `created_date`  | - | `datetime` |
-| `display_id` | - | `string` |
+| `created_date`  | When the proposal was opened | `datetime` |
+| `display_id` | Globally unique tracking ID | `string` |
 
 ---
 
@@ -12,6 +12,7 @@
 #### Fields
 | Property Name | Description | Type |
 | ------------- | ----------- | ---- |
-| `email`  | - | `string` |
+| `email`  | Email address | `string` |
+| `organization_role` | Job title | `string` | 
 
 
