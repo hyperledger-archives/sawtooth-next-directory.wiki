@@ -1,5 +1,5 @@
 # Wireframes + Flows
-## Flows
+
 ## Screens
 ### Landing
 A user who navigates to NEXT Directory is shown recommended roles or recommended packs.
@@ -22,7 +22,7 @@ The user is presented with a large input box to enter a mandatory message statin
 ### Awaiting Approval
 #### Roles (Single-party Request)
 
-After requesting access, the request is moved to Your Requests.
+After requesting access, the user is presented with the Your Requests page. The role moves from the Recommended sidebar tab to the Your Requests sidebar tab.
 
 <a href="https://www.dropbox.com/s/s5agqkvxegxmgqd/U3.png">
   <img src="https://www.dropbox.com/s/s5agqkvxegxmgqd/U3.png?raw=1" width="340">
@@ -42,8 +42,10 @@ After making a request, a user can have a conversation with any approver if clar
 The bot will suggest efficient ways to get a quick approval.
 
 <a href="https://www.dropbox.com/s/1a9d9x3vpk1hopi/U5.png">
-  <img src="https://www.dropbox.com/s/1a9d9x3vpk1hopi/U5.png?raw=1" width="340">
+  <img src="https://www.dropbox.com/s/1a9d9x3vpk1hopi/U5.png?raw=1" width="520">
 </a>
+
+<sub>_Your Requests_</sub>
 
 ---
 ### Request Snapshot
@@ -53,6 +55,50 @@ Gives an overview of all the pending requests and key actions an approver might 
 Snapshots can be configured (daily / weekly, etc.) to notify the approver as needed.
 
 <a href="https://www.dropbox.com/s/9v0fn1f79oyg7qt/Snapshot.png">
-  <img src="https://www.dropbox.com/s/9v0fn1f79oyg7qt/Snapshot.png?raw=1" width="340">
+  <img src="https://www.dropbox.com/s/9v0fn1f79oyg7qt/Snapshot.png?raw=1" width="520">
 </a>
 
+<sub>_Request Snapshot_</sub>
+
+---
+### Approval
+
+An approver views the categorized pending requests by either Roles or People. When viewing by People, an approver can select all requests by person and approve them all at once.
+
+By clicking on the the info icon next to a requester's avatar, an approver can get details about the requester's role and organizational hierarchy.
+
+<a href="https://www.dropbox.com/s/vt8y8muirw12u4f/A1.png">
+  <img src="https://www.dropbox.com/s/vt8y8muirw12u4f/A1.png?raw=1" width="340">
+</a>
+
+<a href="https://www.dropbox.com/s/unj7gr5zotpge0u/A3.png">
+  <img src="https://www.dropbox.com/s/unj7gr5zotpge0u/A3.png?raw=1" width="340">
+</a>
+
+
+<sub>_Individual Requests By Person (Left), Individual Requests By Role (Right)_</sub>
+
+---
+
+## Flows
+
+### Single Request
+<a href="https://www.dropbox.com/s/lvgfvp6xlgjyv0w/NEXT%20Flowcharts-Single%20Request.jpg">
+  <img src="https://www.dropbox.com/s/lvgfvp6xlgjyv0w/NEXT%20Flowcharts-Single%20Request.jpg?raw=1" width="200">
+</a>
+
+### Approval
+<a href="https://www.dropbox.com/s/yful4no6u8sin56/NEXT%20Flowcharts-Approval%20Flow.jpg">
+  <img src="https://www.dropbox.com/s/yful4no6u8sin56/NEXT%20Flowcharts-Approval%20Flow.jpg?raw=1" width="200">
+</a>
+
+### Hierarchical
+<a href="https://www.dropbox.com/s/32dunnfvowmyhp5/NEXT%20Flowcharts-Hierarchical.jpg">
+  <img src="https://www.dropbox.com/s/32dunnfvowmyhp5/NEXT%20Flowcharts-Hierarchical.jpg?raw=1" width="200">
+</a>
+
+---
+### Links
+
+* **[Wireframes (XD)](https://www.dropbox.com/s/3lmcgqi3mat7joj/XD_1.xd?dl=0)**
+* **[User Journeys for NEXT (Keynote)](https://www.dropbox.com/s/3lmcgqi3mat7joj/XD_1.xd?dl=0)**
