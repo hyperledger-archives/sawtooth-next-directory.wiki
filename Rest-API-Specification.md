@@ -13,6 +13,7 @@
 | Property Name | Description | Type |
 | ------------- | ----------- | ---- |
 | `email`  | Email address | `string` |
-| `organization_role` | Job title | `string` | 
+| `organization_role` | Job title | `string` |
+| `avatar` | URL to user profile picture | `string` |
 
 
