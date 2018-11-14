@@ -33,7 +33,7 @@ Windows-specific prerequisites:
  1. Git-bash must be installed: https://git-scm.com/downloads
  2. Git-bash will conflict with the 64-bit version of Cyqwin. Windows users must uninstall if present and instead install the 32-bit version of cygwin: https://cygwin.com/install.html
  3. Run the cygwin installer again and install the 64 bit versions of libtool, automake, and pkgconfig.
- 4. Run ``echo 'export PATH="$PATH:/c/cygwin/bin"' > ~./bashrc`` in git-bash to access those tools from git-bash. 
+ 4. Run ``echo 'export PATH="$PATH:/c/cygwin/bin"' > ~/.bashrc`` in git-bash to access those tools from git-bash. 
  5. Add ``C:\cygwin\bin`` to your Windows PATH variable as well.
  6. Add ``COMPOSE_CONVERT_WINDOWS_PATHS=1`` to .env to allow docker-compose to run as per: https://github.com/docker/for-win/issues/1829 
  7. Run ``echo 'export PATH="$PATH:/c/Python37"' > ~/.bashrc`` in git-bash to run Python3.7 and pip3 from git-bash.
