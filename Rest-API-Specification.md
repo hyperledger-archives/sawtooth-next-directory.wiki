@@ -1,5 +1,5 @@
 # Rest API Specification
-`GET /api/proposals/{id}`
+### `GET /api/proposals/:id`
 #### Fields
 | Property Name | Description | Type |
 | ------------- | ----------- | ---- |
@@ -8,7 +8,7 @@
 
 ---
 
-`GET /api/users/{id}`
+### `GET /api/users/:id`
 #### Fields
 | Property Name | Description | Type |
 | ------------- | ----------- | ---- |
@@ -16,4 +16,37 @@
 | `organization_role` | Job title | `string` |
 | `avatar` | URL to user profile picture | `string` |
 
+---
+
+### `GET /api/users/:id/proposals/closed`
+
+---
+
+### `GET /api/users/:id/proposals/open`
+#### Fields
+| Property Name | Description | Type |
+| ------------- | ----------- | ---- |
+| `delegated`  | ? | `bool` |
+| `delegators` | - | `array` |
+
+---
+
+### `GET /api/users/:id/roles`
+#### Fields
+| Property Name | Description | Type |
+| ------------- | ----------- | ---- |
+| `pack_id`  | - | `string` |
+
+---
+
+### `GET /api/packs`
+#### Fields
+| Property Name | Description | Type |
+| ------------- | ----------- | ---- |
+| `id`  | - | `string` |
+| `name`  | - | `string` |
+| `roles`  | - | `array` |
+
+
+### `POST /api/packs`
 
