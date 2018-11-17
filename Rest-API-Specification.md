@@ -45,8 +45,15 @@
 | ------------- | ----------- | ---- |
 | `id`  | - | `string` |
 | `name`  | - | `string` |
+| `description`  | - | `string` |
 | `roles`  | - | `array` |
 
-
+---
 ### `POST /api/packs`
+---
+### `GET /api/roles`
+#### Fields
+| Property Name | Description | Type |
+| ------------- | ----------- | ---- |
+| `description`  | - | `string` |
 
