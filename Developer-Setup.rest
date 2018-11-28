@@ -12,7 +12,7 @@ checks out/commits with newlines as-is:
 -------------
 Prerequisites
 -------------
-Python 3.7 and pip are installed: https://www.python.org/downloads/
+Python 3.6 and pip are installed: https://www.python.org/downloads/
 
 Docker and docker-compose are installed: https://docs.docker.com/docker-for-windows/install/
 
@@ -36,7 +36,7 @@ Windows-specific prerequisites:
  4. Run ``echo 'export PATH="$PATH:/c/cygwin/bin"' > ~/.bashrc`` in git-bash to access those tools from git-bash. 
  5. Add ``C:\cygwin\bin`` to your Windows PATH variable as well.
  6. Add ``COMPOSE_CONVERT_WINDOWS_PATHS=1`` to .env to allow docker-compose to run as per: https://github.com/docker/for-win/issues/1829 
- 7. Run ``echo 'export PATH="$PATH:/c/Python37"' > ~/.bashrc`` in git-bash to run Python3.7 and pip3 from git-bash.
+ 7. Run ``echo 'export PATH="$PATH:/c/Python36"' > ~/.bashrc`` in git-bash to run Python3.6 and pip3 from git-bash.
  8. Restart git-bash to allow the changes to take effect.
  9. Always run ``./bin/start`` in git-bash.
 
@@ -81,7 +81,7 @@ Setup your virtualenv
  1. Navigate to the top level of the project (sawtooth-next-directory)
  2. Run the following:
     ::
-         python3.7 -m venv ENV
+         python3.6 -m venv ENV
 You now should have a folder named ENV in the sawtooth-next-directory folder.  It will automatically be ignored by the .gitignore.  This is your virtualenv for the project.
 
 Working in your virtualenv
