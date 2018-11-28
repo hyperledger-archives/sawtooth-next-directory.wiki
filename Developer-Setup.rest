@@ -142,3 +142,19 @@ Once again this will be using PyCharm as an example.  This is to unite all pep8 
 
 You are now done.  If you want it easily available for selection under External tools go to http://pylint.pycqa.org/en/latest/user_guide/ide-integration.html#pylint-in-pycharm and follow the section 'Using External Tools'
   
+Client
+================
+Run the following:
+::
+  # Install Yarn and Gulp globally
+  npm install -g yarn gulp
+
+Install NPM packages:
+::
+  # Install NPM packages and create yarn.lock
+  cd client && yarn
+
+Semantic UI should be built once before first:
+::
+  # Build Semantic UI files
+  yarn build:semantic
