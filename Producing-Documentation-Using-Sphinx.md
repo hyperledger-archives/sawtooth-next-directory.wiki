@@ -1,3 +1,8 @@
+Preconditions:
+  You should have Make installed on your system:
+    Windows: http://gnuwin32.sourceforge.net/packages/make.htm
+    MacOS: Install XCode (it will be included)
+
 Install Sphinx from your Venv:
 
 pip install sphinx
