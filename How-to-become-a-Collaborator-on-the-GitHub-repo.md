@@ -11,7 +11,7 @@ HelpDesk: https://rt.linuxfoundation.org/SelfService/
 Request Type: HelpDesk
 
 #### Subject: 
-Add {user} to team sawtooth-core-contributors (GitHub)
+Add {user} to team sawtooth-next-contributors (GitHub)
 
 #### Body:
 
