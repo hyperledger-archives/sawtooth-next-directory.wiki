@@ -2,7 +2,7 @@
 
 ## View Downstream
 * Direct Reports
-* Descendants
+* Descendents
 
 
 ## Upstream Approvals
