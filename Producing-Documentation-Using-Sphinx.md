@@ -6,13 +6,14 @@
 
     MacOS: Install XCode (it will be included)
 
+    Install Sphinx in your Venv:
+
+    pip install sphinx
+
+    The standard Sphinx build files already exist in sawtooth-next-directory (make.bat, Makefile, conf.py). For more information on installation, go to the Sphinx tutorial docs. 
+
+
 ## Building Locally:
-
-Install Sphinx in your Venv:
-
-pip install sphinx
-
-The standard Sphinx build files already exist in sawtooth-next-directory (make.bat, Makefile, conf.py). For more information on installation, go to the Sphinx tutorial docs.
 
 To compile the source reStructuredText files into Html, run command:
 
