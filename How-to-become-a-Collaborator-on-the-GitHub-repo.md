@@ -1,9 +1,3 @@
-Go to: https://github.com/orgs/hyperledger/teams/sawtooth-core-contributors/members
-
-And click "Request to Join"
-
-***
-
 Then, an existing member needs to submit a HelpDesk request to have that user approved.
 
 HelpDesk: https://rt.linuxfoundation.org/SelfService/
