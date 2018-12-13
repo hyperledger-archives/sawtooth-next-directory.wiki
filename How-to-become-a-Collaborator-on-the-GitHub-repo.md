@@ -1,4 +1,4 @@
-Then, an existing member needs to submit a HelpDesk request to have that user approved.
+An existing Linux Foundation member needs to submit a HelpDesk request to have the new contributor approved.
 
 HelpDesk: https://rt.linuxfoundation.org/SelfService/
 
