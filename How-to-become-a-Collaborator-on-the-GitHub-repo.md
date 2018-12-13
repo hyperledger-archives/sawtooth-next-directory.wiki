@@ -9,7 +9,7 @@ Add {user} to team sawtooth-next-contributors (GitHub)
 
 #### Body:
 
-Can you please add {name}, user "{user}" to team "sawtooth-core-contributors" on GitHub.
+Can you please add {name}, user "{user}" to team "sawtooth-next-contributors" on GitHub.
 
 Membership in this team is required to have permissions to collaborate on the "sawtooth-next-directory" repo.
 
