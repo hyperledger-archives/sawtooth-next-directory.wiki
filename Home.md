@@ -12,4 +12,6 @@
 
 #### Contributions: [Contribution Guidelines](https://github.com/hyperledger/sawtooth-next-directory/blob/master/CONTRIBUTING.md)
 
+***
 
+#### Supported browsers:  NEXT v1.0 is being verified to work on Chrome v71.0 and Firefox 65.0 
