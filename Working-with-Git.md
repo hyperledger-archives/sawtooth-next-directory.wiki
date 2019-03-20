@@ -53,9 +53,13 @@ More information
 [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
 
 ### Run formatter, linter, and tests:
+
 This is to be able to pass travis when making your PR
+
 Formatter:  `./bin/build -f`
+
 Linter:  `./bin/build -l`
+
 Tests:  `./bin/build -t`
 
 ### Rebasing commits within your feature branch
