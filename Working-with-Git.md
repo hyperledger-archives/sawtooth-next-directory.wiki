@@ -24,15 +24,15 @@ Fork it to your username: https://github.com/{username}/sawtooth-next-directory
 
 `git remote -v`
 
-### Keep your fork master clean and up-to-date
+### Keep your fork develop clean and up-to-date
 
 `git fetch upstream`
 
-`git checkout master`
+`git checkout develop`
 
-`git rebase upstream/master`
+`git rebase upstream/develop`
 
-`git push`
+`git push origin develop`
 
 ### Create a feature branch
 
@@ -52,6 +52,12 @@ More information
 
 [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
 
+### Run formatter, linter, and tests:
+This is to be able to pass travis when making your PR
+Formatter:  `./bin/build -f`
+Linter:  `./bin/build -l`
+Tests:  `./bin/build -t
+
 ### Rebasing commits within your feature branch
 
 #### update the remotes for your upstream branch
@@ -60,7 +66,7 @@ More information
 
 #### grab the latest changes for your upstream branch
 
-`git pull upstream/master`
+`git pull upstream/develop`
 
 #### Perform an interactive rebase
 
@@ -70,7 +76,7 @@ More information
 
 Kick off the rebase
 
-`git rebase -i upstream/master`
+`git rebase -i upstream/develop`
 
 This will put you into vim with all of your commits listed at the top like so:
 ```
@@ -85,7 +91,7 @@ Go into insert mode and fixup or squash extraneous commits:
 
 ```
 pick <git hash> 'Commit messages for feature/task 1'
-squash <git hash> 'Merging master... changes related to task1'
+squash <git hash> 'Merging develop... changes related to task1'
 squash <git hash> 'Fixed typo.... changes related to task1'
 pick <git hash> 'Commit messages for feature/task 2'
 ```
@@ -105,7 +111,7 @@ If there are conflicts, and they have been resolved, your rebase is still underw
 
 ### Two reviewers must approve the pull request
 
-### Last approver does a Rebase Merge into master
+### Last approver does a Rebase Merge into develop
 
 Click on the dropdown button next to merge button and select rebase and merge. Then click rebase and merge
 
