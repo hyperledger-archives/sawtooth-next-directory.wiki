@@ -56,7 +56,7 @@ More information
 This is to be able to pass travis when making your PR
 Formatter:  `./bin/build -f`
 Linter:  `./bin/build -l`
-Tests:  `./bin/build -t
+Tests:  `./bin/build -t`
 
 ### Rebasing commits within your feature branch
 
