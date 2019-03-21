@@ -1,63 +1,59 @@
 The processes documented here is the standard protocol for the creation/movement/closing of tickets for the Sawtooth Next Directory Project.
 
 # Issue Tracking
-The project board for tickets can be found in the Zenhub account here: https://app.zenhub.com/workspace/o/hyperledger/sawtooth-next-directory/boards?filterLogic=any&activeFilters=assignees&repos=111021627
+The project board for tickets can be found in the [Zenhub](https://app.zenhub.com/workspace/o/hyperledger/sawtooth-next-directory/boards?filterLogic=any&activeFilters=assignees&repos=111021627) account here: 
 
 If you need to request access to Zenhub do so through the chat channel.
 
 The board is used to track the progress of each Github issue.  There are 6 columns:
-1. Backlog
-2. Groomed
-3. In Progress
-4. In Review
-5. Done
-6. Closed
 
-**Backlog**: Issues when they are first created reside and is the backlog of issues that will need to be addressed and completed
+**1. Backlog** --  Issues when they are first created reside here and is the backlog of issues that will need to be addressed and completed
 
-**Groomed**: Issues that have been triaged with description details, title, milestone assignment, labels, and point estimation go.
+**2. On Deck** -- Candidate issues for the next sprint.  The Backlog gets triaged and sorted and top issues are brought to this pipeline for grooming and sizing.
 
-**In Progress**: All issues that have been picked up and are actively being worked on.
+**3. Sprint Committed** -- Issues assigned to the sprint start here.  They will move to this pipeline as they are accepted by the team at Sprint Planning.
 
-**In Review**: Issues that have a Pull Request(PR) associated with it and is waiting 2 approvals to be merged.
+**4. In Progress** -- All issues that have been picked up and are actively being worked on.
 
-**Done**: Issues that have been completed and have been merged in.
+**5. In Review** -- Issues that have an associated Pull Request(PR) and are awaiting 2 approvals before they can be be merged.
 
-**Closed**: Issues that have been completed fully and are operating as expected within the project.
+**6. Closed** -- Issues that have been completed and have been merged into the DEV branch.
+
+Note: each pipeline should be considered to be in priority order _within that pipeline._ Naturally, Items enter the process from the left and exit on the right and as they transition sometimes priority gets scrambled.  If there are questions, please ask in the [team's RocketChat](https://chat.hyperledger.org/channel/sawtooth-next-directory)
 
 # Creating an Issue
 1. Select 'New Issue' in Github under the Issues tab
-2. Select the type of issue: Epic, User Story, or Task
-3. Fill out the title field with the following 'Milestone[Type] Title' where Milestone is the milestone if known (ex:S3, S4), Type is either Epic, User Story, or Task in brackets, and Title is a short phrase to represent the tickets.
-4. Fill out the fields in the template of the ticket as best as possible.
+2. Select the type template to use: Bug, Epic or User Story (Note: the use of 'Task' is deprecated)
+3. Fill out the fields of the template as best as possible.
 5. Click on 'Submit New Issue'
-The issue will now be sitting in the backlog.
+The issue will now be sitting in the backlog - ready to be triaged.
 
 # Issue Progression
-Everything else will be done in [Zenhub](https://app.zenhub.com/workspace/o/hyperledger/sawtooth-next-directory/boards?filterLogic=any&activeFilters=assignees&repos=111021627).  The ticket you just created should be sitting in the 'Backlog' column.  You move it to the correct column based on the following criteria and by click and dragging.
+Everything else will be done in [Zenhub](https://app.zenhub.com/workspace/o/hyperledger/sawtooth-next-directory/boards?filterLogic=any&activeFilters=assignees&repos=111021627).  The ticket you just created should be sitting in the 'Backlog' column.  It will be moved through the pipelines according to the following criteria:
 
-### To move to the 'Groomed' column:
-1. All description details must be fleshed out in a manner where the what is to be done in this issue is understood. 
-2. If the Milestone has not been put in the Title and is now known put it in front of the ticket type.
-3. In the column to the right three fields should be filled out: Labels, Milestone, Estimate.
-   a. There should be at least 2 labels, one for type and one for the portion of the project this addresses.  
-      Others can be added if deemed necessary
-   b.  Milestone can once again be left alone if is not known yet.
-   c. Estimate should be filled out. We use the Fibonacci sequence for estimates (1,2,3,5,8,13...).  This is a rough estimate of the amount of work this ticket will be.  If it is quick and well known 1, if it is long, but well known 2 or 3, if it is sort of known, but some parts need to be researched 5.  If it is unknown or large 8.  Typically if it estimated at an 8 or higher you should try to break the ticket into multiple user stories.
-The ticket may now be moved to 'Groomed'
+### To move to the 'On Deck' column:
+1. All description details should be fleshed out -- description of the work, user story describing the value, T-shirt size estimate and acceptance criteria. 
+2. Product Owner and Scrum Master have met and pulled together candidate issues to review with the team.
+3. Team Grooming meeting happens...
+
+    - Issues are discussed with the dev team to check completeness of details on the issue.  Are there blockers?  Is acceptance criteria understood?
+    - Team has the chance to add technical issues as well -- is there work required to pave the way for upcoming features?  Is there tech debt that should be addressed?  
+    - Priorities are reviewed and dependencies noted.  The team signs off on the order of the stories.
+    - Preliminary sizing can be done here. We use the Fibonacci sequence for estimates (1,2,3,5,8,13...).  This is a rough estimate of the amount of work this ticket will be.  If it is quick and well known 1, if it is long, but well known 2 or 3, if it is sort of known, but some parts need to be researched 5.  If it is unknown or large 8.  Typically if it estimated at an 8 or higher you should try to break the ticket into multiple user stories.
+
+### To move to 'Sprint Committed':
+Team holds Sprint Planning and reviews candidate issues against team capacity.  Final sizing of stories is done here.  The 'milestone' field is filled in and the Sprint is formally kicked off.
 
 ### To move to 'In Progress':
-All fields from 'Groomed' should be complete and assignee must be selected in the ticket and a milestone should be selected.  We operate off of Kanban, so try to complete your ticket before selecting another to be assigned to.  Also try to select one in the current milestone, as we would like to hit our sprint goals rapidly so we can work on the backlog further.
+Developer picks up the story and begins work.
 
 ### To move to 'In Review':
 All work should be done and the branch should be ready to merge.  Linter and code formatting should have been run on it.  All work will need to be submitted into a Pull Request. The Pull Request should be made of one squashed commit of all of your commits.  The commits also must be signed.  Follow the Instructions [here](https://github.com/hyperledger/sawtooth-next-directory/wiki/Git-Pull-Requests).
 
-### To move to 'Done':
+### To move to 'Closed':
 Issue must:
 1. Pass Travis
 2. Pass DCO validation
 3. Have 2 approvals from other members who know the interactions and portion of the code being affected.
 4. Be merged.
 
-### To move to 'Closed':
-Issue should be merged in and all aspects of the tickets description satisfied or made into more tickets, if new issues have arisen.
