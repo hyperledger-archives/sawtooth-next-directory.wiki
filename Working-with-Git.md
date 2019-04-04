@@ -20,7 +20,7 @@ Fork it to your username: https://github.com/{username}/sawtooth-next-directory
 
 ### Add the main repo as an upstream so you can keep your fork up-to-date
 
-`git remote add upstream https://github.com/hyperledger/sawtooth-next-directory`
+`git remote add upstream https://github.com/tmobile/sawtooth-next-directory`
 
 `git remote -v`
 
