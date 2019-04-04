@@ -8,7 +8,7 @@ Squashing within a branch has proven to be tricky for new contributors. Below ar
 
 ### Fork the sawtooth-next-directory repository
 
-Navigate to https://github.com/hyperledger/sawtooth-next-directory and click "Fork" button in the upper-right. 
+Navigate to https://github.com/tmobile/sawtooth-next-directory and click "Fork" button in the upper-right. 
 
 Fork it to your username: https://github.com/{username}/sawtooth-next-directory
 
